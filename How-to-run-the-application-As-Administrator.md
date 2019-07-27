@@ -17,7 +17,7 @@ start "Start Black Spirit Helper" "C:\Users\This\AppData\Roaming\Microsoft\Windo
 ```
 3. Right click on the **.bat** file and select **Create shortcut**.
 4. The created shortcut is that which you want to run if you want to run the application As Administrator.
-    - Depending on your privilegens in your computer, sometimes you only need to run the **.bat** file to run the application As Administrator.
+    - Depending on your privileges in your computer, sometimes you only need to run the **.bat** file to run the application As Administrator.
     - You can also set an official icon to the shortcut: [red icon](https://github.com/Frixs/BlackSpiritHelper/blob/master/Production/BlackSpiritHelper/icon_red.ico?raw=true), [white icon](https://github.com/Frixs/BlackSpiritHelper/blob/master/Production/BlackSpiritHelper/icon_white.ico?raw=true).
 5. Thanks to this process, you can right click on your new shortcut and choose **Run as administrator**.
     - I hope this helped.
