@@ -8,4 +8,4 @@ The overlay opens on the same screen, where the main window of the application i
 To interact with the overlay, you need to hold **L. ALT** key.
 
 ### The overlay does not work in the game. I cannot interact with it.
-Try to run the application **As Administrator**.
+Try to run the application **As Administrator**. See, for more info about **[How to run the application As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/How-to-run-the-application-As-Administrator)**.
