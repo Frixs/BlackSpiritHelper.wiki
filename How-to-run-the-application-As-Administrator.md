@@ -8,7 +8,7 @@ You can set, you want to force the application to start with the administrator p
 ### 2. Make your own shortcut (Advanced).
 You can set the privileges in the exe file in Properties->Compatibility tab directly. But with this, you cannot run the application via the updater shortcut (**.appref-ms**).  
 To run the application via updater, you need to follow these steps:  
-1. Download prepared **.bat** file **[here](TODO).
+1. Download prepared **.bat** file **[here](https://github.com/Frixs/BlackSpiritHelper/blob/master/Release/Black%20Spirit%20Helper.bat)**.
 2. Edit the file in Notepad and make sure the path is correct.
     - The path should point to the shortcut of the application through which you are running the application.
     - You should have something like this:
