@@ -1,5 +1,5 @@
 ### Application is not starting when my computer starts.
-Send log file to developers. You can locate it easily through the application settings.
+Send log file to developers. You can locate it easily through the application settings.  
 **BUT** most of the time, it is caused due to application startup shortcut location change. The location may look something like this:
 ```
 C:\users\<USER>\appdata\roaming\microsoft\windows\start menu\programs\tomas frixs\Black Spirit Helper.appref-ms
