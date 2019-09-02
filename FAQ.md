@@ -1,3 +1,11 @@
+### Application is not starting when my computer starts.
+Send log file to developers. You can locate it easily through the application settings.
+**BUT** most of the time, it is caused due to application startup shortcut location change. The location may look something like this:
+```
+C:\users\<USER>\appdata\roaming\microsoft\windows\start menu\programs\tomas frixs\Black Spirit Helper.appref-ms
+```
+You must NOT change this path, because this path is used to start your application when your computer starts.
+
 ### I cannot see overlay in the game.
 The overlay works only in windowed mode. For games running in the fullscreen mode, it does not work. You need to run your game in Fullscreen-Windowed.
 
