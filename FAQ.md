@@ -6,6 +6,9 @@ C:\users\<USER>\appdata\roaming\microsoft\windows\start menu\programs\tomas frix
 ```
 You must NOT change this path, because this path is used to start your application when your computer starts.
 
+### My user settings does not save!
+Your user settings saves everytime you close the application.
+
 ### I cannot see overlay in the game.
 The overlay works only in windowed mode. For games running in the fullscreen mode, it does not work. You need to run your game in Fullscreen-Windowed.
 
