@@ -1,3 +1,5 @@
+## How to run the application As Administrator
+
 The application is deployed by configurable package developed by Microsoft. Which, by the way, offers a lot of functionality with very easy configuration, but also it has a disadvantage, because it is not intended for applications with administrator privileges.  
 We have two options, how to run the application As Administrator.  
 
