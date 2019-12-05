@@ -1,12 +1,12 @@
   * **[Home](https://github.com/Frixs/BlackSpiritHelper/wiki)**
-  * **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/Getting-Started)**
+  * **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)**
     * **[Daily Check Section]()**
     * **[Schedule Section]()**
-    * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/Timer-Section-Guide)**
+    * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
     * **[Watchdog Section]()**
     * **[Preferences]()**
       * **[Connection]()**
   * **[FAQ](https://github.com/Frixs/BlackSpiritHelper/wiki/FAQ)**
   * **[Misc]()**
-    * **[Certificate Installation](https://github.com/Frixs/BlackSpiritHelper/wiki/Certificate-installation)**
-    * **[Run As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/How-to-run-the-application-As-Administrator)**
+    * **[Certificate Installation](https://github.com/Frixs/BlackSpiritHelper/wiki/Certificateinstallation)**
+    * **[Run As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/HowToRunAsAdministrator)**
