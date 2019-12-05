@@ -6,7 +6,7 @@ _How to start using the application._
 Folow **[the instructions to install the application](https://github.com/Frixs/BlackSpiritHelper/wiki/Installation)** on your computer.
 
 ### 2. Launch!
-Now you can start explore! Check how much you can benefit from this application!
+Now you can start explore! Check how much you can benefit from using this application!
 
 * **[Daily Check Section](https://github.com/Frixs/BlackSpiritHelper/wiki/DailyCheckSection)**
 * **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
