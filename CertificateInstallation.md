@@ -1,3 +1,5 @@
+## Certificate Installation
+
 1. **Right click** on the downloaded **setup.exe** file a choose **Properties**. And there, click on the **Details** button.
 <p align="center">
     <img src="https://github.com/Frixs/BlackSpiritHelper/blob/master/Resources/Cert_guide_1.jpg" alt="1" width="400" style="text-align:center;">
