@@ -1,5 +1,5 @@
   * **[Home](https://github.com/Frixs/BlackSpiritHelper/wiki)**
-  * **[Get Started](https://github.com/Frixs/BlackSpiritHelper/wiki/How-to-get-started)**
+  * **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/Getting-Started)**
     * **[Daily Check Section]()**
     * **[Schedule Section]()**
     * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/Timer-Section-Guide)**
