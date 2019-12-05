@@ -1,3 +1,5 @@
+## Timer Section Guide
+
 <p align="center">
     <img src="https://github.com/Frixs/BlackSpiritHelper/blob/master/Resources/Timer_guide_1.jpg" alt="Timer guide" style="text-align:center;">
 </p>
