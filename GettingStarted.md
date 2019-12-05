@@ -1,9 +1,14 @@
 _How to start using the application._
 
-### Getting Started
+## Getting Started
 
-Installation
-steps
-Work in progress.
+### 1. Installation
+Folow **[the instructions to install the application](https://github.com/Frixs/BlackSpiritHelper/wiki/Installation)** on your computer.
 
-Use the main menu on the right side to navigate through the wiki.
+### 2. Launch!
+Now you can start explore! Check how much you can benefit from this application!
+
+* **[Daily Check Section](https://github.com/Frixs/BlackSpiritHelper/wiki/DailyCheckSection)**
+* **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
+* **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
+* **[Watchdog Section](https://github.com/Frixs/BlackSpiritHelper/wiki/WatchdogSection)**
