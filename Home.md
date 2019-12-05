@@ -1,3 +1,9 @@
-Welcome to the BlackSpiritHelper wiki!
+## Welcome to the BlackSpiritHelper wiki!
 
-Use the main menu on the right side to navigate through the wiki.
+This wiki will serve as a repository for all information on how to use or how to start using the application.
+
+If you are new here, start with the [[Getting Started]] page.
+
+If you're looking for answers to specific problems, go to specific section under [[Getting Started]] page.
+
+If you have any specific questions or would like to discuss ideas for this application, you can contact the author with the link inside the application on home page.
