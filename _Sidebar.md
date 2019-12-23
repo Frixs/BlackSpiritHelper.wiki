@@ -4,7 +4,7 @@
     * **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
     * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
     * **[Watchdog Section](https://github.com/Frixs/BlackSpiritHelper/wiki/WatchdogSection)**
-    * **[Preferences](https://github.com/Frixs/BlackSpiritHelper/wiki/PreferencesPage)**
+    * **Preferences**
       * **[Connection](https://github.com/Frixs/BlackSpiritHelper/wiki/PreferencesConnection)**
   * **[FAQ](https://github.com/Frixs/BlackSpiritHelper/wiki/FAQ)**
   * **Misc**
