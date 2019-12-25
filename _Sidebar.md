@@ -10,3 +10,4 @@
   * **Misc**
     * **[Certificate Installation](https://github.com/Frixs/BlackSpiritHelper/wiki/Certificateinstallation)**
     * **[Run As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/HowToRunAsAdministrator)**
+    * **[Settings Archive](https://github.com/Frixs/BlackSpiritHelper/wiki/SettingsArchive)**
