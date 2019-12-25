@@ -12,3 +12,6 @@ Now you can start explore! Check how much you can benefit from using this applic
 * **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
 * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
 * **[Watchdog Section](https://github.com/Frixs/BlackSpiritHelper/wiki/WatchdogSection)**
+
+### 3. Download predefined settings for your favorite game!
+Go to **[Settings Archive](https://github.com/Frixs/BlackSpiritHelper/wiki/SettingsArchive)**
