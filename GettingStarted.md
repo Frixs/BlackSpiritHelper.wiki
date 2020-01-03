@@ -8,7 +8,6 @@ Folow **[the instructions to install the application](https://github.com/Frixs/B
 ### 2. Launch!
 Now you can start explore! Check how much you can benefit from using this application!
 
-* **[Daily Check Section](https://github.com/Frixs/BlackSpiritHelper/wiki/DailyCheckSection)**
 * **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
 * **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
 * **[Watchdog Section](https://github.com/Frixs/BlackSpiritHelper/wiki/WatchdogSection)**
