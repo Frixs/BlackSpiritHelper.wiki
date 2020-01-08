@@ -14,4 +14,5 @@ The application automatically tracks a new updates and download them if needed b
 
 #### Windows defends you from installing the app!
 It is highly possible that Windows aware of you, it is suspicious software. Which does not automatically mean it is a virus, by the way. Anyway, Windows will always defend you against software without an official license.  
-I made the app just to help others, not for profit. So, I don't mind to pay a lot of money for official cert. :-)
+I made the app just to help others, not for profit. So, I don't mind to pay a lot of money for official cert. :-)  
+**To make sure, you can trust this app you can use any virus detection app (e.g. www.virustotal.com) or check the code by yourself.**
