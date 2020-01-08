@@ -1,0 +1,13 @@
+## Legal Use Proof
+
+_The app does **not** affect any game files in no game._  
+_The app does **not** provide any screen capturing or anything similar to that._  
+_The app does **not** provide any macros._  
+
+_The app works as a standalone app without any needs of other apps/game._
+___
+
+### The official list of games approving this app (with proof)
+| Game  | Proof |
+| ------------- | ------------- |
+| **[Black Desert Online](https://www.blackdesertonline.com/)**  | _Available as soon as possible_  |
