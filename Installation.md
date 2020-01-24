@@ -5,12 +5,12 @@
 #### Installation process
 1. Download installer -> **[setup.exe](https://github.com/Frixs/BlackSpiritHelper/blob/master/Release/setup.exe?raw=true)**.
 3. Run the installer (setup.exe) and follow the installation process.
-    - Turn off your antivirus. It may cause issues during installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
+    - Turn off your antivirus. It may cause issues during the installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install a certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
 4. Your application is installed!
     - Now, you can check, **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)** page!
     
 #### Updating your application
-The application automatically tracks a new updates and download them if needed before each start of the application. Use application shortcut created in the start menu or on your desktop to run the application with update check. If you run the application exe file directly, the update check will not run.
+The application automatically tracks new updates and downloads them if needed before each start of the application. Use application shortcut created in the start menu or on your desktop to run the application with update check. If you run the application exe file directly, the update check will not run.
 
 #### Windows defends you from installing the app!
 It is highly possible that Windows aware of you, it is suspicious software. Which does not automatically mean it is a virus, by the way. Anyway, Windows will always defend you against software without an official license.  
