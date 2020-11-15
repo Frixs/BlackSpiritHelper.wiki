@@ -1,6 +1,6 @@
 ## Installation
 #### Requirements
-- **Windows 10**: 1809/.NET 4.7.2+
+- **Windows 10**: 1809/.NET 4.7.2 and newer
 
 #### Installation process
 1. Download installer -> **[setup.exe](https://github.com/Frixs/BlackSpiritHelper/blob/master/Release/setup.exe?raw=true)**.
