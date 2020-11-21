@@ -8,9 +8,5 @@ Folow **[the instructions to install the application](https://github.com/Frixs/B
 ### 2. Launch!
 Now you can start to explore! Check how much you can benefit from using this application!
 
-* **[Schedule Section](https://github.com/Frixs/BlackSpiritHelper/wiki/ScheduleSection)**
-* **[Timer Section](https://github.com/Frixs/BlackSpiritHelper/wiki/TimerSection)**
-* **[Watchdog Section](https://github.com/Frixs/BlackSpiritHelper/wiki/WatchdogSection)**
-
 ### 3. Download predefined settings for your favorite game!
 Go to **[Settings Archive](https://github.com/Frixs/BlackSpiritHelper/wiki/SettingsArchive)**
