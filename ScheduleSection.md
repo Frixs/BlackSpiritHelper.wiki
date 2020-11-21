@@ -1,3 +1,0 @@
-## Schedule Section Guide
-
-_Work In Progress_
