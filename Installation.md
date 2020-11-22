@@ -5,7 +5,7 @@
 #### Installation process
 1. Download installer -> **[setup.exe](https://github.com/Frixs/BlackSpiritHelper/blob/master/Release/setup.exe?raw=true)**.
 3. Run the installer (setup.exe) and follow the installation process.
-    - Turn off your antivirus. It may cause issues during the installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install a certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
+    - You may need to turn off your antivirus. It may cause issues during the installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install a certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
 4. Your application is installed!
     - Now, you can check, **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)** page!
     
