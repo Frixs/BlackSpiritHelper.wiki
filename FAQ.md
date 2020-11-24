@@ -4,6 +4,11 @@
 3. Go to the "System" category.
 4. Open the "About" menu and scroll down -> you can see Windows Specification there.
 
+### Screen Capture does not show anything!
+Make sure the Windows' version of your system meets the app's [requirements](https://github.com/Frixs/BlackSpiritHelper/wiki/Installation).  
+Make sure the window you try to capture is visible (not minimized).  
+For more specific issues, contact the administrator and send him the app's log file that you can generate on the Preferences page.
+
 ### Application is not starting when my computer starts.
 Send log file to developers. You can locate it easily through the application settings.  
 **BUT** most of the time, it is caused due to change of application startup shortcut location. The location may look something like this:
