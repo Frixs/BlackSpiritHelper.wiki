@@ -1,6 +1,6 @@
 ## Installation
 #### Requirements
-- **Windows 10**: .NET 4.7.2 and newer  
+- **Windows 10**: [.NET 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472) and newer  
 _(Windows 10 2004 and newer is required for the screen capture feature)_
 
 #### Installation process
