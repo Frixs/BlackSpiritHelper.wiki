@@ -26,3 +26,7 @@ To interact with the overlay, you need to hold **L. ALT** key (by default). You 
 
 ### The overlay does not work in the game. I cannot interact with it.
 Try to run the application **As Administrator**. See, for more info about **[How to run the application As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/HowToRunAsAdministrator)**.
+
+### How to properly uninstall the app?
+We are sad that you need to uninstall the application.  
+Anyway, in the app's Preferences page on the bottom, you can see directories where the application's data are stored. First of all, uninstall the app in the correct way -> `Open the Windows' Control Panel -> Programs and Features -> uninstall the app here`. After that, check those directories and delete possibly located data there.
