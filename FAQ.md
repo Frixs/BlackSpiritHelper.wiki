@@ -1,6 +1,6 @@
 ### What is my Windows version?
 1. Open the Windows start menu by hitting the Windows key.
-2. Open the settings menu by clicking the settings menu or typing "Settings".
+2. Open the settings menu by clicking the settings menu or by typing "Settings".
 3. Go to the "System" category
 4. Open the "About" menu and scroll down -> you can see Windows Specification there.
 
