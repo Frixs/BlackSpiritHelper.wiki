@@ -1,3 +1,9 @@
+### What is my Windows version?
+1. Open the Windows start menu by hitting the Windows key.
+2. Open the settings menu by clicking the settings menu or typing "Settings".
+3. Go to the "System" category
+4. Open the "About" menu and scroll down -> you can see Windows Specification there.
+
 ### Application is not starting when my computer starts.
 Send log file to developers. You can locate it easily through the application settings.  
 **BUT** most of the time, it is caused due to change of application startup shortcut location. The location may look something like this:
@@ -6,17 +12,17 @@ C:\users\<USER>\appdata\roaming\microsoft\windows\start menu\programs\tomas frix
 ```
 You must NOT change this path, because this path is used to start your application when your computer starts. That is how ClickOnce deployment from Microsoft works on computers.
 
-### My user settings does not save!
-Your user settings save every time you close the application in the correct way.
+### My user settings do not save!
+Your user settings save every time you close the application in the correct way (by clicking on the save button or the close button - cross).
 
 ### I cannot see the overlay in the game.
-The overlay works only in windowed mode. For games running in the fullscreen mode, it does not work. You need to run your game in Fullscreen-Windowed.
+The overlay works only in windowed mode. For games running in fullscreen mode, it does not work. You need to run your game in Fullscreen-Windowed.
 
-### The overlay is still opening in another screen.
-The overlay opens in the same screen, where the main window of the application is located.
+### The overlay is still opening on another screen.
+The overlay opens on the same screen, where the main window of the application is located.
 
 ### I cannot click and move with the overlay.
-To interact with the overlay, you need to hold **L. ALT** key.
+To interact with the overlay, you need to hold **L. ALT** key (by default). You can set your custom key on the Preferences page.
 
 ### The overlay does not work in the game. I cannot interact with it.
 Try to run the application **As Administrator**. See, for more info about **[How to run the application As Administrator](https://github.com/Frixs/BlackSpiritHelper/wiki/HowToRunAsAdministrator)**.
