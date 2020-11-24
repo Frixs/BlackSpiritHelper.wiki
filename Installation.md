@@ -8,7 +8,12 @@
     - You may need to turn off your antivirus. It may cause issues during the installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install a certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
 4. Your application is installed!
     - Now, you can check, **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)** page!
-    
+***    
+**_Upon the launch. Check out the Preferences page and set the major settings by your needs.  
+It is recommended to force the app to run As Administrator to be able to control the app's overlay from within other windows such as your game._**  
+<img src="https://github.com/Frixs/BlackSpiritHelper/blob/master/Resources/installation_mandatory_guide_1.jpg" alt="Mandatory settings guide 1" style="text-align:center;">
+<img src="https://github.com/Frixs/BlackSpiritHelper/blob/master/Resources/installation_mandatory_guide_2.jpg" alt="Mandatory settings guide 2" style="text-align:center;">
+***
 #### Updating your application
 The application automatically tracks new updates and downloads them if needed before each start of the application. Use the application shortcut created in the start menu or on your desktop to run the application with an update check. If you run the application exe file directly, the update check will not run.
 
