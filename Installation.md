@@ -1,6 +1,7 @@
 ## Installation
 #### Requirements
-- **Windows 10**: 1903/.NET 4.7.2 and newer
+- **Windows 10**: .NET 4.7.2 and newer  
+_(Windows 10 2004 and newer is required for screen capture feature)_
 
 #### Installation process
 1. Download installer -> **[setup.exe](https://github.com/Frixs/BlackSpiritHelper/blob/master/Release/setup.exe?raw=true)**.
