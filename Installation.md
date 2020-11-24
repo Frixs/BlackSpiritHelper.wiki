@@ -8,7 +8,7 @@ _(Windows 10 2004 and newer is required for the screen capture feature)_
 3. Run the installer (setup.exe) and follow the installation process.
     - You may need to turn off your antivirus. It may cause issues during the installation due to you do not have installed my publisher certificate on your computer. You will see me under the name "Unknown Publisher". If you would like to install a certificate to prevent this, you can follow the installation [here](https://github.com/Frixs/BlackSpiritHelper/wiki/CertificateInstallation) (It is not required).
 4. Your application is installed!
-    - Now, you can check, **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)** page!
+    - Now, you can check out **[Getting Started](https://github.com/Frixs/BlackSpiritHelper/wiki/GettingStarted)** page!
 ***    
 **_Upon the launch. Check out the Preferences page and set the major settings by your needs.  
 It is recommended to force the app to run As Administrator to be able to control the app's overlay from within other windows such as your game._**  
