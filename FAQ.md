@@ -21,9 +21,9 @@ You must NOT change this path, because this path is used to start your applicati
 Your user settings save every time you close the application in the correct way (by clicking on the save button or the close button - cross).
 
 ### I cannot see the overlay in the game.
-The overlay works only in windowed mode. For games running in fullscreen mode, it does not work. You need to run your game in Fullscreen-Windowed.
+The overlay works only in windowed mode. For games running in fullscreen mode, it does not work, unfortunately. You need to run your game in Fullscreen-Windowed.
 
-### The overlay is still opening on another screen.
+### The overlay is opening on another screen.
 The overlay opens on the same screen, where the main window of the application is located.
 
 ### I cannot click and move with the overlay.
