@@ -1,4 +1,4 @@
-### Screen Capture does not show anything!
+### Screen Display does not show anything!
 Make sure the Windows' version of your system meets the app's [requirements](https://github.com/Frixs/BlackSpiritHelper/wiki/Installation).  
 Make sure the window you try to capture is visible (not minimized).  
 For more specific issues, contact the administrator and send him the app's log file that you can generate on the Preferences page.
