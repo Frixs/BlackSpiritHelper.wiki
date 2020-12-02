@@ -3,6 +3,9 @@ Make sure the Windows' version of your system meets the app's [requirements](htt
 Make sure the window you try to capture is visible (not minimized).  
 For more specific issues, contact the administrator and send him the app's log file that you can generate on the Preferences page.
 
+### Screen Display works but the video-player is not showing in!
+It is a common bug in the Chrome web browser. Try to enable/disable Hardware Acceleration, but the best solution to this and maybe the only one is to use a different browser. Opera GX and Firefox work great!
+
 ### What is my Windows version?
 1. Open the Windows start menu by hitting the Windows key.
 2. Open the settings menu by clicking the settings menu or by typing "Settings".
